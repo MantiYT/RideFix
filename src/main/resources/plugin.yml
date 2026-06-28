@@ -1,0 +1,9 @@
+name: FunExtraRepair
+version: '1.0'
+main: ru.mantiyt.ridefix.RideFix
+api-version: '1.16'
+depend: [LuckPerms]
+softdepend: [PlayerPoints]
+commands:
+  repair:
+    aliases: [fix, кузфшк, ашч]
